@@ -66,7 +66,7 @@ const AdminSongForm = ({ song, id, artists }: AdminSongFormProps) => {
 
     try {
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_BASE_URL}${url}`,
+        `${url}`,
         {
           method: method,
           headers: {

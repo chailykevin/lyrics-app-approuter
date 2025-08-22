@@ -8,6 +8,13 @@
       "when": 1752730346388,
       "tag": "0000_material_captain_universe",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1755835506077,
+      "tag": "0001_colorful_miss_america",
+      "breakpoints": true
     }
   ]
 }

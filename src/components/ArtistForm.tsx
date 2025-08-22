@@ -41,7 +41,7 @@ const AdminArtistForm = ({ id, artist }: AdminArtistFormProps) => {
 
     try {
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_BASE_URL}${url}`,
+        `${url}`,
         {
           method: method,
           headers: {
